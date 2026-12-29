@@ -2,6 +2,8 @@
 
 Two responsive pages built with plain HTML, CSS and JavaScript. No framework and no dependencies.
 
+Live site: https://theoneabovell.github.io/even-cargo-website/
+
 - `index.html`: Homepage (8 sections)
 - `impact.html`: Our Impact (10 sections)
 
