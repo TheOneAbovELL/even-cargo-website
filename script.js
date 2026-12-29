@@ -85,3 +85,25 @@ if (model) {
   new ResizeObserver(place).observe(model);
   go(0);
 }
+
+// Copy the email address, for visitors without an email app set up.
+const copy = document.querySelector(".copy");
+if (copy && navigator.clipboard) {
+  const said = document.querySelector(".copied");
+  copy.hidden = false;
+  copy.addEventListener("click", async () => {
+    let done = true;
+    try {
+      await navigator.clipboard.writeText(copy.dataset.copy);
+    } catch {
+      // Some browsers block the clipboard API, so copy from a temporary field.
+      const field = document.createElement("textarea");
+      field.value = copy.dataset.copy;
+      document.body.append(field);
+      field.select();
+      done = document.execCommand("copy");
+      field.remove();
+    }
+    said.textContent = done ? "Email address copied." : "Could not copy. Select the address above instead.";
+  });
+}

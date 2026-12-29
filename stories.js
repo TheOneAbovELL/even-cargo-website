@@ -25,7 +25,8 @@ function add(parent, tag, text, className) {
 }
 
 for (const woman of stories) {
-  const card = add(list, "li", "", "story");
+  const full = woman.photo || woman.quote || woman.story;
+  const card = add(list, "li", "", full ? "story" : "story brief");
   const portrait = add(card, "div", "", "portrait");
   if (woman.photo) {
     const photo = add(portrait, "img");
@@ -40,7 +41,6 @@ for (const woman of stories) {
   add(body, "p", woman.city);
   if (woman.quote) add(body, "blockquote", `“${woman.quote}”`);
   if (woman.story) add(body, "p", woman.story);
-  if (!woman.quote || !woman.story || !woman.photo) {
-    add(body, "p", "Photo, story and quote to be added from the coffee-table book.", "pending");
-  }
 }
+
+document.getElementById("story-note").hidden = stories.every((w) => w.photo && w.quote && w.story);

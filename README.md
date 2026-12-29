@@ -26,6 +26,7 @@ Open `index.html` in a browser, or serve the folder:
 - Women reached through Mahila Rozgar Maah are labelled separately from women placed.
 - The four mobility statistics are drawn as 100 figures each, and the employment model has a clickable six-stop ride.
 - Keyboard focus, skip link, text alternatives and reduced-motion support are included.
+- Link previews, a contact panel that works without an email app, and a phone menu that still works without JavaScript.
 
 ## Content still needed from Even Cargo
 

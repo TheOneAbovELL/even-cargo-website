@@ -182,9 +182,13 @@ p + p { margin-top: .9em; }
 }
 
 @media (max-width: 720px) {
-  .menu { display: block; }
-  .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--white); flex-direction: column; padding: 14px 20px 22px; border-bottom: 1px solid #dbe3ee; }
-  .nav.open { display: flex; }
+  .js .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--white); flex-direction: column; padding: 14px 20px 22px; border-bottom: 1px solid #dbe3ee; }
+  .js .nav.open { display: flex; }
+  .menu { display: none; }
+  .js .menu { display: block; }
+  .header .wrap { flex-wrap: wrap; }
+  html:not(.js) .header { position: static; }
+  html:not(.js) .nav { flex-wrap: wrap; gap: 4px 18px; padding-bottom: 10px; }
   .collage img:first-child { border-radius: 60px 6px 6px 6px; }
   .photo-band { grid-template-columns: 1fr; }
   .bars li { grid-template-columns: 84px 1fr; gap: 14px; }
@@ -226,3 +230,25 @@ p + p { margin-top: .9em; }
 /* Stops the scooter widening the page while the screen is being resized or rotated */
 .model { overflow-x: clip; }
 .model .rider svg { display: block; }
+
+/* Contact panel */
+.contact { padding-block: clamp(48px, 7vw, 88px); }
+.contact .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+.contact h2 { margin-bottom: 14px; }
+.reach { display: inline-block; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 700; color: var(--navy); overflow-wrap: anywhere; }
+button.btn { font: 700 1rem "Anek Latin", sans-serif; background: transparent; cursor: pointer; margin-top: 18px; }
+button.btn:hover { background: var(--navy); }
+button.btn.primary { background: var(--orange); margin-top: 0; }
+button.btn.primary:hover { background: var(--navy); }
+button.btn[hidden] { display: none; }
+.copied { font-weight: 600; min-height: 1.65em; }
+@media (max-width: 900px) { .contact .wrap { grid-template-columns: 1fr; } }
+
+/* Stories awaiting content */
+#story-note { margin: -24px 0 28px; }
+.story.brief { flex-direction: row; align-items: center; gap: 14px; padding: 14px; }
+.story.brief .portrait { flex: none; width: 56px; height: 56px; aspect-ratio: auto; border-radius: 50%; }
+.story.brief .portrait b { font-size: 1.5rem; }
+.story.brief > div:last-child { padding: 0; }
+.story.brief h3 { font-size: 1.2rem; }
+.menu { min-height: 44px; }
