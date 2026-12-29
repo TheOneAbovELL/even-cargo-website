@@ -3,15 +3,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SITE = "https://theoneabovell.github.io/even-cargo-website/"
-MEDIA = "https://evencargo.in/static/media/"
-LOGO = MEDIA + "even-cargo-logo.c9ecb4a2e0830bea9a45.png"
-TEAM = MEDIA + "delivery-team.e20f68cca89de51fb8f2.jpg"
-RIDERS = MEDIA + "service1.c0b6504897e6da1b6947.jpg"
-ROAD = MEDIA + "service4.16e976f98336a44cc02a.jpg"
-TRAINING = MEDIA + "service5.54a71cce3a7320682ee4.jpg"
-SORTING = MEDIA + "service6.7fb002bd0b43a520b84e.jpg"
-RIDER = MEDIA + "service7.719fef950445644b56c3.jpg"
-MAP = MEDIA + "map.f96d341ff6cebd56493f.png"
+MEDIA = "images/"
+LOGO = MEDIA + "logo.png"
+TEAM = MEDIA + "team.jpg"
+RIDERS = MEDIA + "riders.jpg"
+ROAD = MEDIA + "road.jpg"
+TRAINING = MEDIA + "training.jpg"
+SORTING = MEDIA + "sorting.jpg"
+RIDER = MEDIA + "rider.jpg"
+MAP = MEDIA + "map.png"
 MAIL = "mailto:contact@evencargo.in?subject=Partnering%20with%20Even%20Cargo"
 
 
@@ -39,7 +39,7 @@ def page(filename, title, description, body):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{SITE}{'' if filename == 'index.html' else filename}">
-<meta property="og:image" content="{TEAM}">
+<meta property="og:image" content="{SITE}{TEAM}">
 <meta property="og:image:alt" content="The Even Cargo team with their scooters">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add("js")</script>
@@ -133,10 +133,10 @@ rows = [
 row_html = "".join(f'<div class="row">{img(s, a, " loading=lazy")}<h3>{h}</h3><p>{p}</p></div>' for s, a, h, p in rows)
 
 partners = [
-    ("business.e0e5cc144dc8ba2707af.png", "Business partners", "Delhivery, Amazon, Clovia, Flyrobe, Flipkart and Myntra"),
-    ("funding.b23a33af4ae0575abcf8.png", "Funding partners", "DBS Foundation, Social Alpha and RPG Foundation"),
-    ("knowledge.963a6a8451273ebcc4e8.png", "Knowledge partners", "Harvard University, TISS and Bain &amp; Company"),
-    ("resoure.816255d4f48045df5435.png", "Resource partners", "Hero Electric and Tata Capital"),
+    ("partners-business.png", "Business partners", "Delhivery, Amazon, Clovia, Flyrobe, Flipkart and Myntra"),
+    ("partners-funding.png", "Funding partners", "DBS Foundation, Social Alpha and RPG Foundation"),
+    ("partners-knowledge.png", "Knowledge partners", "Harvard University, TISS and Bain &amp; Company"),
+    ("partners-resource.png", "Resource partners", "Hero Electric and Tata Capital"),
 ]
 partner_html = "".join(f'<figure>{img(MEDIA + f, alt, " loading=lazy")}<figcaption>{c}</figcaption></figure>' for f, c, alt in partners)
 

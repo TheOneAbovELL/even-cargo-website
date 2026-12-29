@@ -34,4 +34,4 @@ Open `index.html` in a browser, or serve the folder:
 - **Cities:** the full list of 18. The 13 shown come from the current website's map and the story locations.
 - **Map:** the map image is the one on the current website and marks 10 cities. An updated map is needed.
 - **Partners:** approved logos for government and development partners. The logos shown are those on the current website.
-- **Photographs:** higher-resolution originals. Photos and logos currently load from evencargo.in.
+- **Photographs:** higher-resolution originals. The photos and logos in `images/` are copies from evencargo.in and remain Even Cargo's.
